@@ -14,3 +14,6 @@ ls --color=auto
 rm background.jpg
 l
 ls --color=auto
+touch header.png
+ls --color=auto
+cp header.png images
