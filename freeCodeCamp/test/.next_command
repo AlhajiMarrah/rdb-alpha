@@ -62,3 +62,4 @@ touch styles.css
 ls --color=auto
 mv styles.css client/src
 find
+find client
