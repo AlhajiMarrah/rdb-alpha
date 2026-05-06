@@ -113,3 +113,19 @@ find client/assets/images
 find
 ls --color=auto
 rmdir images
+ls --color=auto
+cd images
+ls --color=auto
+cd ..
+ls --color=auto
+cd client
+ls --color=auto
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+cd ..
+cd ..
+cd ..
+rm images/background.png
+rm images/background.jpg
