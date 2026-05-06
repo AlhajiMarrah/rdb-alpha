@@ -20,3 +20,4 @@ cp header.png images
 touch footer.jpeg
 ls --color=auto
 cp footer.jpeg images
+cd images
