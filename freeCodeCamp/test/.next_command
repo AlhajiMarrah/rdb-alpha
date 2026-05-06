@@ -12,3 +12,5 @@ cd website
 cd ..
 ls --color=auto
 rm background.jpg
+l
+ls --color=auto
