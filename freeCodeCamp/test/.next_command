@@ -148,3 +148,9 @@ find
 rm client/assets/icons/freeCodeCamp
 find
 mkdir client/assets/fonts
+touch roboto-bold.woff client/assets/fonts
+find
+ls --color=auto
+rm roboto-bold.woff
+ls --color=auto
+touch client/assets/fonts/roboto-bold.woff
