@@ -34,3 +34,11 @@ ls --color=auto
 touch lato.font
 ls --color=auto
 mv lato.font lato.ttf
+touch menlo.font
+list
+ls --color=auto
+rm menlo.font menlo.otf
+mv menlo.font menlo.otf
+ls --color=auto
+touch menlo.font
+mv menlo.font menlo.otf
