@@ -17,3 +17,6 @@ ls --color=auto
 touch header.png
 ls --color=auto
 cp header.png images
+touch footer.jpeg
+ls --color=auto
+cp footer.jpeg images
