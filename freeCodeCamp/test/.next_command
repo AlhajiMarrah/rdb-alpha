@@ -138,3 +138,9 @@ ls --color=auto
 touch CodeRoad.svg
 ls --color=auto
 mv CodeRoad.svg client/assets/icons
+mv freeCodeCamp client/assets/icons
+rm freeCodeCamp
+ls --color=auto
+touch freeCodeCamp.svg
+ls --color=auto
+mv freeCodeCamp.svg client/assets/icons
